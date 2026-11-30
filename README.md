@@ -81,9 +81,9 @@ public class Thiago {
 
 | Projeto | O que faz | Tecnologias |
 |---------|-----------|-------------|
-| [**NOME DO PROJETO 1**](https://github.com/SEU-USUARIO/projeto-1) | Descreva em uma frase o que ele resolve | `HTML` `CSS` `JavaScript` |
-| [**NOME DO PROJETO 2**](https://github.com/SEU-USUARIO/projeto-2) | Descreva em uma frase o que ele resolve | `Java` `MySQL` |
-| [**NOME DO PROJETO 3**](https://github.com/SEU-USUARIO/projeto-3) | Descreva em uma frase o que ele resolve | `JavaScript` `API` |
+| [**NOME DO PROJETO 1**]([https://github.com/SEU-USUARIO/projeto-1](https://github.com/thiagoLXRD/CadastroAluno4)) | Descreva em uma frase o que ele resolve | `HTML` `CSS` `JavaScript` |
+| [**NOME DO PROJETO 2**]([https://github.com/SEU-USUARIO/projeto-2](https://github.com/thiagoLXRD/Desenvolvimento-para-Dispositivos-M-veis-Aula-14--1)) | meus primeiro desenvolvimento em dispositivo movel | `JavaScript` |
+
 
 ---
 
